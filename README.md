@@ -1,4 +1,5 @@
-# The CongoNames Corpus: A Large-Scale Labeled Dataset of Congolese Personal Names
+# [CongoNames Corpus: A Large-Scale Labeled Dataset of Congolese Personal Names](https://www.mdpi.com/2306-5729/11/7/169)
+> Data 11, no. 7: 169. https://doi.org/10.3390/data11070169
 
 [![audit](https://github.com/bernard-ng/drc-names-corpus/actions/workflows/audit.yml/badge.svg)](https://github.com/bernard-ng/drc-names-corpus/actions/workflows/audit.yml)
 [![quality](https://github.com/bernard-ng/drc-names-corpus/actions/workflows/quality.yml/badge.svg)](https://github.com/bernard-ng/drc-names-corpus/actions/workflows/quality.yml)
@@ -8,6 +9,24 @@
 ## Abstract
 
 Personal names are fundamental to cultural identity, yet many African countries lack large, structured datasets of names for language research and technology. This paper presents **CONGONAMES**, the first large-scale corpus of personal names from the Democratic Republic of the Congo (DRC). Derived from public national exam records, the corpus contains over 8 million name entries standardized and enriched with metadata including gender and regional provenance. We detail a reproducible pipeline for extracting and normalizing name data from PDF documents using automated parsing and regex-based formatting. The resulting dataset provides rich opportunities to analyze naming conventions across one of Africa’s most linguistically diverse nations. We benchmark basic statistics of the corpus and illustrate its potential use in downstream applications. By releasing the corpus and processing tools openly, we aim to support research in African NLP, onomastics, and social science, and to address the gap in resources for Congolese and African personal names.
+
+## How to cite this work
+```bib
+
+@Article{data11070169,
+AUTHOR = {Bernard, Tshabu Ngandu and Amaury, Cansa Kayembe and Merlec, Mpyana Mwamba},
+TITLE = {CongoNames Corpus: A Large-Scale Labeled Dataset of Congolese Personal Names},
+JOURNAL = {Data},
+VOLUME = {11},
+YEAR = {2026},
+NUMBER = {7},
+ARTICLE-NUMBER = {169},
+URL = {https://www.mdpi.com/2306-5729/11/7/169},
+ISSN = {2306-5729},
+ABSTRACT = {Personal names carry cultural and linguistic identity, yet most African countries lack large-scale, structured name datasets suitable for natural language processing (NLP) research and computational social science. We present CongoNames, the first large-scale corpus of personal names from the Democratic Republic of the Congo (DRC), derived from publicly released national secondary-school examination palmarès (result lists) 8,053,983 published annually by the DRC Ministry of Education. The corpus comprises name records spanning 16 examination years (2008–2023) across 12 provinces and 304 sub-provincial regions, each enriched with a reported sex marker (M/F) and regional provenance metadata. We describe a fully deterministic, layered processing pipeline (bronze–silver–gold architecture) that converts raw protable document format (PDF) documents into structured comma-separated values (CSV) datasets without manual annotation or machine-learning-based inference. The dataset is validated against school-level census counts extracted from the same source PDFs, yielding extraction error rates below 2% for all years except 2023 (7.81%, flagged due to a layout change). Descriptive analyses document name length and token-count distributions, character-level n-gram profiles, provincial diversity indices, and inter-provincial name-inventory overlap, collectively establishing the dual linguistic origin—locally rooted Bantu components and Christian/French-origin components—that characterize modern Congolese naming practice. The dataset, processing code, and documentation are released openly to support research in African natural language processing (NLP), onomastics, and computational social science.},
+DOI = {10.3390/data11070169}
+}
+```
 
 ## Workflows
 
